@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Base ─────────────────────────────────────────────────────────────────── */
+@layer base {
+  * { box-sizing: border-box; }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-[#030712] text-slate-100 font-sans antialiased;
+    background-image:
+      radial-gradient(at 0% 0%, rgba(37, 99, 235, 0.15) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, rgba(168, 85, 247, 0.15) 0px, transparent 50%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { @apply bg-surface-800; }
+  ::-webkit-scrollbar-thumb { @apply bg-surface-400 rounded-full; }
+  ::-webkit-scrollbar-thumb:hover { @apply bg-brand-600; }
+
+  ::selection { @apply bg-brand-500/40 text-white; }
+}
+
+/* ── Component Utilities ──────────────────────────────────────────────────── */
+@layer components {
+  .font-tech {
+    font-family: 'Orbitron', sans-serif;
+  }
+
+  .glass-card {
+    @apply bg-surface-800/40 backdrop-blur-xl border border-white/[0.08] rounded-2xl shadow-glass;
+  }
+
+  .neural-card {
+    @apply bg-surface-900/60 backdrop-blur-2xl border border-white/[0.05] rounded-xl p-8 text-center
+           transition-all duration-300 hover:border-accent-cyan/40 hover:shadow-[0_0_30px_rgba(34,211,238,0.15)];
+  }
+
+  .btn-neural {
+    @apply inline-flex items-center justify-center gap-3 px-8 py-4 rounded-xl 
+           bg-gradient-to-r from-[#00f2ff] to-[#b026ff] text-white font-tech font-bold 
+           tracking-wider transition-all duration-300 shadow-[0_5px_15px_rgba(176,38,255,0.3)]
+           hover:shadow-[0_8px_25px_rgba(176,38,255,0.5)] hover:-translate-y-0.5 active:scale-95
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-chip {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/[0.03] border border-white/[0.08]
+           text-slate-400 text-xs transition-all duration-200 hover:border-accent-cyan/50 hover:text-white
+           hover:bg-accent-cyan/5;
+  }
+
+  .system-pill {
+    @apply inline-flex items-center gap-3 px-6 py-1.5 rounded-full bg-accent-cyan/5 
+           border-2 border-accent-cyan/30 text-white font-tech text-[10px] font-bold 
+           tracking-[0.2em] shadow-[0_0_15px_rgba(34,211,238,0.2)];
+  }
+
+  .status-dot {
+    @apply w-2 h-2 bg-accent-cyan rounded-full shadow-[0_0_10px_#22d3ee] animate-pulse;
+  }
+}
+
+/* ── Utilities ───────────────────────────────────────────────────────────── */
+@layer utilities {
+  .text-glow-cyan {
+    text-shadow: 0 0 20px rgba(34, 211, 238, 0.6);
+  }
+
+  .bg-neural-mesh {
+    background-image: 
+      radial-gradient(circle at 50% 50%, rgba(0, 242, 255, 0.05) 0%, transparent 70%),
+      url("https://www.transparenttextures.com/patterns/carbon-fibre.png");
+  }
+}

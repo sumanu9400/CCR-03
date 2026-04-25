@@ -1,0 +1,23 @@
+[
+  {
+    "query": "What CCR rules apply to restaurants?",
+    "quality_score": "N/A",
+    "hallucination_detected": false,
+    "response_snippet": "...",
+    "sources_retrieved": 0
+  },
+  {
+    "query": "What laws for movie theaters?",
+    "quality_score": "N/A",
+    "hallucination_detected": false,
+    "response_snippet": "...",
+    "sources_retrieved": 0
+  },
+  {
+    "query": "Regulations for farms in California",
+    "quality_score": "N/A",
+    "hallucination_detected": false,
+    "response_snippet": "...",
+    "sources_retrieved": 0
+  }
+]

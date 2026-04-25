@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CCR Intelligence | Neural Interface</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@400;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+    
+    <div class="interface-wrapper">
+        <header>
+            <div class="system-status">
+                <span class="status-dot"></span>
+                <span class="status-text">SYSTEM ONLINE</span>
+            </div>
+            <h1 class="main-title">CCR INTELLIGENCE</h1>
+            <p class="subtitle">CALIFORNIA CODE OF REGULATIONS • NEURAL INTERFACE v2.0</p>
+        </header>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-value" id="indexed-protocols">6,540</div>
+                <div class="stat-label">INDEXED PROTOCOLS</div>
+                <div class="stat-glow cyan"></div>
+            </div>
+            <div class="stat-card featured">
+                <div class="stat-value">2.0-flash</div>
+                <div class="stat-label">NEURAL ENGINE</div>
+                <div class="stat-glow purple"></div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="vector-dims">768</div>
+                <div class="stat-label">VECTOR DIMENSIONS</div>
+                <div class="stat-glow cyan"></div>
+            </div>
+        </section>
+
+        <main class="query-interface">
+            <div class="input-wrapper">
+                <div class="input-glow"></div>
+                <input type="text" id="query-input" placeholder="Initialize query parameter or use voice command..." autocomplete="off">
+                <button class="voice-btn" title="Voice Command">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="23"></line><line x1="8" y1="23" x2="16" y2="23"></line></svg>
+                </button>
+            </div>
+
+            <div class="actions">
+                <button class="execute-btn">
+                    <span class="btn-text">EXECUTE ANALYSIS</span>
+                    <span class="btn-shimmer"></span>
+                </button>
+            </div>
+
+            <div class="suggestions">
+                <button class="chip"><span class="icon">🔥</span> Heat Illness Prevention (Title 8)</button>
+                <button class="chip"><span class="icon">🏥</span> Workplace First Aid Requirements</button>
+                <button class="chip"><span class="icon">🏢</span> ADA Bathroom Requirements (Title 24)</button>
+            </div>
+        </main>
+
+        <footer>
+            <div class="terminal-output">
+                <span class="prompt">></span> <span id="typing-text">System standby. Ready for input sequence...</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
